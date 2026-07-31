@@ -1,0 +1,11 @@
+id: objectstack-developer-introduction
+product: objectstack
+audience: developers
+status: active
+locales:
+  - en
+  - zh-Hans
+content:
+  presentationOutline:
+    zh-Hans: zh-Hans/presentation-outline.md
+    en: en/presentation-outline.md
