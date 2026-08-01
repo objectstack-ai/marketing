@@ -19,6 +19,10 @@ screenshots/<category>/<screen-id>/
 
 `meta.yaml` is the source of truth for title, alt text, purpose, capture parameters, and asset status. Re-capture both locale variants together when the UI or demo data changes.
 
+## Capture standard
+
+New screenshots for decks and the website use a fixed `1600x900` (`16:9`) browser viewport, light theme, and paired `en` / `zh-Hans` captures. This makes a screenshot directly reusable in a 16:9 slide without cropping product UI. Older candidates remain available for reference until they are deliberately re-captured.
+
 ## Current collection
 
-The first HotCRM-backed collection covers five shared UI capabilities, one analytics view, and four CRM business narratives. The timeline capture is currently blocked by an ObjectUI rendering issue; see its `meta.yaml` for the linked issue and capture status.
+The HotCRM-backed collection includes shared data, UI, automation, governance, and analytics examples, plus CRM business narratives. The timeline capture is currently blocked by an ObjectUI rendering issue; see its `meta.yaml` for the linked issue and capture status.

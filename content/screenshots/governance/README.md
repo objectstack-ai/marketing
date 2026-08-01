@@ -1,3 +1,5 @@
 # Governance screenshots
 
-Capture queue: roles, permission policies, record sharing, field access, audit history, and organization administration.
+| Screen | Status | Use |
+| --- | --- | --- |
+| `sales-representative-permissions` | candidate | Role-based object permissions and record-sharing defaults |

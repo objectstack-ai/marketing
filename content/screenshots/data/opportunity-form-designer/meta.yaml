@@ -1,0 +1,28 @@
+id: data-opportunity-form-designer
+kind: screenshot
+scope: shared
+category: data
+status: candidate
+captured: '2026-08-01'
+capture:
+  application: HotCRM
+  surface: Studio form designer
+  theme: light
+  viewport: 1600x900
+  aspectRatio: '16:9'
+  dataset: curated-opportunities
+locales:
+  en: en.png
+  zh-Hans: zh-Hans.png
+title:
+  en: Opportunity form designer
+  zh-Hans: 商机表单设计器
+alt:
+  en: Studio form designer arranging opportunity fields into business sections.
+  zh-Hans: 在 Studio 中将商机字段编排为业务分组的表单设计器。
+purpose:
+  en: Show metadata-driven data modeling and form composition.
+  zh-Hans: 展示由元数据驱动的数据建模与表单编排。
+notes:
+  en: Studio deliberately shows authoring source labels; the product data view uses its localized labels.
+  zh-Hans: Studio 按设计展示可编辑的源标签；产品数据视图会使用本地化标签。

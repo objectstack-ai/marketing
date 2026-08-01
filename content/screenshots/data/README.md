@@ -1,3 +1,7 @@
 # Data screenshots
 
-Capture queue: object modeling, relations, validation rules, formulas, and record forms. Use a metadata-authoring surface rather than a business application view.
+Use a metadata-authoring surface rather than a business application view.
+
+| Screen | Status | Use |
+| --- | --- | --- |
+| `opportunity-form-designer` | candidate | Form groups and fields composed from data metadata |
