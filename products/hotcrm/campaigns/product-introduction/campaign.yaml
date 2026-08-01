@@ -1,0 +1,11 @@
+id: hotcrm-product-introduction
+product: hotcrm
+audience: business-and-operations-leaders
+status: active
+locales:
+  - zh-Hans
+content:
+  productIntroduction:
+    zh-Hans: zh-Hans/product-introduction.md
+  presentationOutline:
+    zh-Hans: zh-Hans/presentation-outline.md
