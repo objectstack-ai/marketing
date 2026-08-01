@@ -2,8 +2,13 @@ id: ui-timeline
 kind: screenshot
 scope: shared
 category: ui
-status: candidate
+status: blocked
 captured: '2026-08-01'
+blockedBy:
+  issue: https://github.com/objectstack-ai/objectui/issues/3129
+  reason:
+    en: The current published console renders configured timeline dates as "No date".
+    zh-Hans: 当前发布版控制台会将已配置的时间线日期渲染为“无日期”。
 capture:
   application: HotCRM
   theme: dark

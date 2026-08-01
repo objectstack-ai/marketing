@@ -6,17 +6,17 @@ status: candidate
 captured: '2026-08-01'
 capture:
   application: HotCRM
-  theme: dark
-  viewport: 1440x1024
+  theme: light
+  viewport: 1408x964
 locales:
   en: en.png
   zh-Hans: zh-Hans.png
 title:
-  en: Grouped data grid
-  zh-Hans: 分组数据表格
+  en: Account data grid
+  zh-Hans: 客户数据表格
 alt:
-  en: A grouped customer data grid with sortable columns and common list controls.
-  zh-Hans: 带有可排序列和常用列表控件的分组客户数据表格。
+  en: A customer data grid with sortable columns, health indicators, and common list controls.
+  zh-Hans: 带有可排序列、健康指标和常用列表控件的客户数据表格。
 purpose:
   en: Show an information-dense workspace for managing structured business data.
   zh-Hans: 展示用于管理结构化业务数据的信息密集型工作区。

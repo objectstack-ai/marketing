@@ -21,4 +21,4 @@ screenshots/<category>/<screen-id>/
 
 ## Current collection
 
-The first HotCRM-backed collection covers five shared UI capabilities, one analytics view, and four CRM business narratives. See the category README files for the inventory and capture queues.
+The first HotCRM-backed collection covers five shared UI capabilities, one analytics view, and four CRM business narratives. The timeline capture is currently blocked by an ObjectUI rendering issue; see its `meta.yaml` for the linked issue and capture status.
