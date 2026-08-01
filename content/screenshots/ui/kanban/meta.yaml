@@ -7,7 +7,8 @@ captured: '2026-08-01'
 capture:
   application: HotCRM
   theme: light
-  viewport: 1408x964
+  viewport: 1600x900
+  aspectRatio: '16:9'
   dataset: curated-opportunities
 locales:
   en: en.png

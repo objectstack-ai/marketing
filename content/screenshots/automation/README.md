@@ -1,3 +1,7 @@
 # Automation screenshots
 
-Capture queue: flow authoring, workflow rules, approvals, execution history, schedules, and webhooks. Use a controlled demonstration instance with explainable data.
+Use a controlled demonstration instance with explainable data.
+
+| Screen | Status | Use |
+| --- | --- | --- |
+| `large-deal-approval` | candidate | Selected approval node and its configuration in a visual flow |
