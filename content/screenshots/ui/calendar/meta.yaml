@@ -6,9 +6,9 @@ status: candidate
 captured: '2026-08-01'
 capture:
   application: HotCRM
-  theme: dark
-  viewport: 1440x1024
-  dataset: curated-campaign-schedule
+  theme: light
+  viewport: 1408x964
+  dataset: curated-campaign-schedule-7
 locales:
   en: en.png
   zh-Hans: zh-Hans.png

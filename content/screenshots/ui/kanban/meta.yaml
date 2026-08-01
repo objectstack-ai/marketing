@@ -6,8 +6,8 @@ status: candidate
 captured: '2026-08-01'
 capture:
   application: HotCRM
-  theme: dark
-  viewport: 1440x1024
+  theme: light
+  viewport: 1408x964
   dataset: curated-opportunities
 locales:
   en: en.png
