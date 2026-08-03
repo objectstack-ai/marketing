@@ -1,0 +1,11 @@
+id: hotcrm-sales-director-introduction
+product: hotcrm
+audience: sales-directors
+status: active
+locales:
+  - zh-Hans
+content:
+  presentationOutline:
+    zh-Hans: zh-Hans/presentation-outline.md
+  presentations:
+    zh-Hans: zh-Hans/hotcrm-sales-director-introduction-zh-Hans.pptx
