@@ -3,9 +3,11 @@ product: objectstack
 audience: enterprise-decision-makers
 status: active
 locales:
+  - en
   - zh-Hans
 content:
   presentationOutline:
+    en: en/presentation-outline.md
     zh-Hans: zh-Hans/presentation-outline.md
   presentations:
     zh-Hans: zh-Hans/objectstack-executive-introduction-zh-Hans.pptx
