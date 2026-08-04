@@ -10,4 +10,5 @@ content:
     zh-Hans: zh-Hans/presentation-outline.md
     en: en/presentation-outline.md
   presentations:
+    en: en/objectstack-developer-introduction-en.pptx
     zh-Hans: zh-Hans/objectstack-developer-introduction-zh-Hans.pptx
