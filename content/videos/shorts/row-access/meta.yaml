@@ -1,0 +1,11 @@
+id: row-access
+recordedWith: HotCRM 7.1.0
+recordedAt: '2026-12-24'
+voice: ai
+locales:
+  zh-Hans:
+    status: review
+    title: 同一张表每人看到的不同
+    summary: 同一张客户表，经理看到九个客户，欧洲区的销售只看到两个。
+    duration: 40
+    links: {}

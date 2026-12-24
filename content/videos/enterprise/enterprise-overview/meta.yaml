@@ -1,0 +1,13 @@
+id: enterprise-overview
+recordedWith: ObjectOS Enterprise（本地构建镜像，测试许可证）
+recordedAt: '2026-12-24'
+voice: ai
+notes:
+  - 部署那一幕用的是测试许可证和本地构建的镜像；有正式镜像和演示许可证后补录，再公开发布。
+locales:
+  zh-Hans:
+    status: review
+    title: ObjectOS 企业版
+    summary: 装在自己的服务器上，权限跟着组织架构走，AI 的每一次调用都有记录。
+    duration: 76
+    links: {}

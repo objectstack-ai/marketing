@@ -1,0 +1,11 @@
+id: discount-approval
+recordedWith: HotCRM 7.1.0
+recordedAt: '2026-12-24'
+voice: ai
+locales:
+  zh-Hans:
+    status: review
+    title: 大折扣先过经理
+    summary: 折扣超过 30% 自动转给销售经理，审批期间报价锁定，谁批的、什么时间都有记录。
+    duration: 46
+    links: {}

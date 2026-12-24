@@ -10,6 +10,7 @@
 | ObjectOS 官网与最终客户产品体验 | `objectos` | 维护面向最终客户的叙事与资产，不修改网站运行时代码。 |
 | 企业版能力、定价与商业约束 | `cloud` | 引用可对外承诺的内容，不在此重写商业事实。 |
 | 产品定位、PPT、案例、官网文案与素材 | `marketing` | 唯一的营销内容来源。 |
+| 视频的文案、封面和发布状态 | `marketing` | 见 [视频库](content/videos/README.md)；成片在 Cloudflare R2，录制工具在 `objectstack`。 |
 
 ## 内容与语言结构
 

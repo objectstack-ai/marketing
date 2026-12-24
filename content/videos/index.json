@@ -1,0 +1,147 @@
+{
+  "categories": [
+    {
+      "id": "overview",
+      "title": {
+        "en": "Overview",
+        "zh-Hans": "总览"
+      },
+      "audience": {
+        "en": "First-time visitors",
+        "zh-Hans": "第一次听说的人"
+      }
+    },
+    {
+      "id": "shorts",
+      "title": {
+        "en": "Everyday work",
+        "zh-Hans": "业务短片"
+      },
+      "audience": {
+        "en": "Business owners",
+        "zh-Hans": "业务负责人"
+      }
+    },
+    {
+      "id": "ai",
+      "title": {
+        "en": "AI",
+        "zh-Hans": "AI"
+      },
+      "audience": {
+        "en": "Executives and business owners",
+        "zh-Hans": "老板、业务负责人"
+      }
+    },
+    {
+      "id": "enterprise",
+      "title": {
+        "en": "Enterprise",
+        "zh-Hans": "企业版"
+      },
+      "audience": {
+        "en": "IT, security and procurement",
+        "zh-Hans": "IT、信息安全、采购"
+      }
+    },
+    {
+      "id": "stories",
+      "title": {
+        "en": "Business stories",
+        "zh-Hans": "业务故事"
+      },
+      "audience": {
+        "en": "Customers in evaluation",
+        "zh-Hans": "已经在谈的客户"
+      }
+    },
+    {
+      "id": "developer",
+      "title": {
+        "en": "Developers",
+        "zh-Hans": "开发者"
+      },
+      "audience": {
+        "en": "Developers building with AI",
+        "zh-Hans": "用 AI 写业务系统的开发者"
+      }
+    }
+  ],
+  "films": [
+    {
+      "id": "add-field",
+      "category": "shorts",
+      "voice": "ai",
+      "recordedWith": "HotCRM 7.1.0",
+      "locales": {
+        "zh-Hans": {
+          "status": "review",
+          "title": "不写代码加一个字段",
+          "summary": "管理员给商机加一个「竞品报价」字段，保存后销售马上就能填。",
+          "duration": 37,
+          "links": {}
+        }
+      }
+    },
+    {
+      "id": "discount-approval",
+      "category": "shorts",
+      "voice": "ai",
+      "recordedWith": "HotCRM 7.1.0",
+      "locales": {
+        "zh-Hans": {
+          "status": "review",
+          "title": "大折扣先过经理",
+          "summary": "折扣超过 30% 自动转给销售经理，审批期间报价锁定，谁批的、什么时间都有记录。",
+          "duration": 46,
+          "links": {}
+        }
+      }
+    },
+    {
+      "id": "lead-form",
+      "category": "shorts",
+      "voice": "ai",
+      "recordedWith": "HotCRM 7.1.0",
+      "locales": {
+        "zh-Hans": {
+          "status": "review",
+          "title": "官网表单自动变线索",
+          "summary": "客户在官网留言，系统自动记成线索，分给一位销售，并提醒三天内跟进。",
+          "duration": 45,
+          "links": {}
+        }
+      }
+    },
+    {
+      "id": "row-access",
+      "category": "shorts",
+      "voice": "ai",
+      "recordedWith": "HotCRM 7.1.0",
+      "locales": {
+        "zh-Hans": {
+          "status": "review",
+          "title": "同一张表每人看到的不同",
+          "summary": "同一张客户表，经理看到九个客户，欧洲区的销售只看到两个。",
+          "duration": 40,
+          "links": {}
+        }
+      }
+    },
+    {
+      "id": "enterprise-overview",
+      "category": "enterprise",
+      "voice": "ai",
+      "recordedWith": "ObjectOS Enterprise（本地构建镜像，测试许可证）",
+      "locales": {
+        "zh-Hans": {
+          "status": "review",
+          "title": "ObjectOS 企业版",
+          "summary": "装在自己的服务器上，权限跟着组织架构走，AI 的每一次调用都有记录。",
+          "duration": 76,
+          "links": {}
+        }
+      }
+    }
+  ]
+}

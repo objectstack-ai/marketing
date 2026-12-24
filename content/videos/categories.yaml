@@ -1,0 +1,20 @@
+# The six lines of the series, in the order the website lists them.
+# A film's folder name decides its category: content/videos/<category>/<film>/.
+- id: overview
+  title: { en: Overview, zh-Hans: 总览 }
+  audience: { en: First-time visitors, zh-Hans: 第一次听说的人 }
+- id: shorts
+  title: { en: Everyday work, zh-Hans: 业务短片 }
+  audience: { en: Business owners, zh-Hans: 业务负责人 }
+- id: ai
+  title: { en: AI, zh-Hans: AI }
+  audience: { en: Executives and business owners, zh-Hans: 老板、业务负责人 }
+- id: enterprise
+  title: { en: Enterprise, zh-Hans: 企业版 }
+  audience: { en: 'IT, security and procurement', zh-Hans: IT、信息安全、采购 }
+- id: stories
+  title: { en: Business stories, zh-Hans: 业务故事 }
+  audience: { en: Customers in evaluation, zh-Hans: 已经在谈的客户 }
+- id: developer
+  title: { en: Developers, zh-Hans: 开发者 }
+  audience: { en: Developers building with AI, zh-Hans: 用 AI 写业务系统的开发者 }

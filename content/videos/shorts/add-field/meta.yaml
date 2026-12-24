@@ -1,0 +1,11 @@
+id: add-field
+recordedWith: HotCRM 7.1.0
+recordedAt: '2026-12-24'
+voice: ai
+locales:
+  zh-Hans:
+    status: review
+    title: 不写代码加一个字段
+    summary: 管理员给商机加一个「竞品报价」字段，保存后销售马上就能填。
+    duration: 37
+    links: {}

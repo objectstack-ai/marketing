@@ -1,0 +1,11 @@
+id: lead-form
+recordedWith: HotCRM 7.1.0
+recordedAt: '2026-12-24'
+voice: ai
+locales:
+  zh-Hans:
+    status: review
+    title: 官网表单自动变线索
+    summary: 客户在官网留言，系统自动记成线索，分给一位销售，并提醒三天内跟进。
+    duration: 45
+    links: {}

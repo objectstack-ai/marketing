@@ -1,0 +1,14 @@
+{
+  "name": "objectstack-marketing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "videos:index": "node scripts/videos.mjs index",
+    "videos:check": "node scripts/videos.mjs check",
+    "videos:release": "node scripts/videos.mjs release",
+    "test": "node --test scripts/videos.test.mjs"
+  },
+  "dependencies": {
+    "yaml": "^2.8.1"
+  }
+}
